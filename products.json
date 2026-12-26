@@ -1,0 +1,51 @@
+
+[
+    {
+        "id": 1,
+        "name": "Smart Watch",
+        "price": 50,
+        "category": "Electronics",
+        "image": "images/watch.jpg",
+        "description": "Modern smart watch with useful features."
+    },
+    {
+        "id": 2,
+        "name": "Headphones",
+        "price": 30,
+        "category": "Electronics",
+        "image": "images/headphones.jpg",
+        "description": "High quality headphones with clear sound."
+    },
+    {
+        "id": 3,
+        "name": "Running Shoes",
+        "price": 40,
+        "category": "Fashion",
+        "image": "images/shoes.jpg",
+        "description": "Comfortable shoes for everyday activities."
+    },
+    {
+        "id": 4,
+        "name": "T-Shirt",
+        "price": 20,
+        "category": "Fashion",
+        "image": "images/tshirt.jpg",
+        "description": "Comfortable and stylish everyday T-shirt."
+    },
+    {
+        "id": 5,
+        "name": "Laptop",
+        "price": 500,
+        "category": "Electronics",
+        "image": "images/laptop.jpg",
+        "description": "Powerful laptop for work and study."
+    },
+    {
+        "id": 6,
+        "name": "Backpack",
+        "price": 35,
+        "category": "Accessories",
+        "image": "images/backpack.jpg",
+        "description": "Practical backpack with spacious storage."
+    }
+]

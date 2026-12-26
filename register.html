@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Abood Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2 class="logo">Abood Store</h2>
+        <a href="index.html">Back to Home</a>
+    </nav>
+
+    <section class="auth-container">
+
+        <div class="auth-box">
+
+            <h2>Create Account</h2>
+            <p>Join Abood Store today!</p>
+
+            <form id="register-form">
+
+                <input
+                    type="text"
+                    id="register-name"
+                    placeholder="Full Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="register-email"
+                    placeholder="Email Address"
+                    required
+                >
+
+                <input
+                    type="password"
+                    id="register-password"
+                    placeholder="Password (at least 6 characters)"
+                    minlength="6"
+                    required
+                >
+
+                <input
+                    type="password"
+                    id="confirm-password"
+                    placeholder="Confirm Password"
+                    required
+                >
+
+                <button type="submit">Create Account</button>
+
+            </form>
+
+            <p id="register-message"></p>
+
+            <p>
+                Already have an account?
+                <a href="login.html">Login</a>
+            </p>
+
+        </div>
+
+    </section>
+
+    <script type="module">
+
+        import { registerUser } from "./js/auth.js";
+
+        const registerForm = document.getElementById("register-form");
+
+        registerForm.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const name = document.getElementById("register-name").value;
+            const email = document.getElementById("register-email").value;
+            const password = document.getElementById("register-password").value;
+            const confirmPassword = document.getElementById("confirm-password").value;
+
+            const message = document.getElementById("register-message");
+
+            if (password !== confirmPassword) {
+
+                message.textContent = "Passwords do not match!";
+                message.style.color = "red";
+                return;
+
+            }
+
+            const result = registerUser(name, email, password);
+
+            message.textContent = result.message;
+
+            if (result.success) {
+
+                message.style.color = "green";
+
+                registerForm.reset();
+
+                setTimeout(function() {
+                    window.location.href = "login.html";
+                }, 1200);
+
+            } else {
+
+                message.style.color = "red";
+
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Abood Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2 class="logo">Abood Store</h2>
+        <a href="index.html">Back to Store</a>
+    </nav>
+
+    <section class="auth-container">
+
+        <div class="auth-box">
+
+            <h2>Complete Your Order</h2>
+            <p>Enter your delivery information</p>
+
+            <form id="checkout-form">
+
+                <input
+                    type="text"
+                    id="customer-name"
+                    placeholder="Full Name"
+                    required
+                >
+
+                <input
+                    type="email"
+                    id="customer-email"
+                    placeholder="Email Address"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="customer-address"
+                    placeholder="Delivery Address"
+                    required
+                >
+
+                <input
+                    type="tel"
+                    id="customer-phone"
+                    placeholder="Phone Number"
+                    required
+                >
+
+                <label for="payment-method">Payment Method</label>
+
+                <select id="payment-method" required>
+                    <option value="">Select Payment Method</option>
+                    <option value="Cash on Delivery">Cash on Delivery</option>
+                    <option value="Credit Card (Demo)">Credit Card (Demo)</option>
+                    <option value="PayPal (Demo)">PayPal (Demo)</option>
+                </select>
+
+                <button type="submit">Place Order</button>
+
+            </form>
+
+            <div id="order-message"></div>
+
+            <div id="order-summary"></div>
+
+        </div>
+
+    </section>
+
+    <script type="module" src="js/checkout.js"></script>
+
+</body>
+</html>
