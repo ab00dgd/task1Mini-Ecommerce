@@ -1,4 +1,3 @@
-
 # Abood Store - Advanced E-Commerce Website
 
 ## Project Description
@@ -110,7 +109,7 @@ Payment methods are simulated for educational purposes only. No real transaction
 
 ## Developer
 
-Student Name: [Your Name]
+Student Name: Abdulrahman Al-Jedi
 
 Course: Front-End Development
 
